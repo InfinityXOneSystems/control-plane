@@ -1,0 +1,7 @@
+- [x] Implement core orchestration logic
+- [x] Implement MCP server
+- [x] Implement Omni Gateway integration
+- [x] Implement Ollama integration
+- [x] Create Terraform configuration
+- [x] Create Dockerfile
+- [ ] Set up CI/CD pipeline
